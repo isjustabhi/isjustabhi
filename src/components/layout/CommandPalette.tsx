@@ -11,9 +11,7 @@ const commands = [
     label: item.label,
     group: "Navigate",
   })),
-  { href: "/research", label: "Research", group: "Navigate" },
   { href: "/writing", label: "Writing", group: "Navigate" },
-  { href: "/beyond-code", label: "Beyond the code", group: "Navigate" },
   ...projects.map((project) => ({
     href: project.caseStudy ?? `/projects#${project.slug}`,
     label: project.title,

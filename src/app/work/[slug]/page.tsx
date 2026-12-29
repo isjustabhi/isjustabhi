@@ -1,14 +1,15 @@
 import { ArchitectureDiagram } from "@/components/projects/ArchitectureDiagram";
 import { Button } from "@/components/ui/Button";
 import { Container } from "@/components/ui/Container";
-import { ProjectCover } from "@/components/ui/ProjectCover";
 import { caseStudies } from "@/content/case-studies";
 import { getProject } from "@/data/projects";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 
 export function generateStaticParams() {
-  return Object.keys(caseStudies).map((slug) => ({ slug }));
+  return Object.keys(caseStudies)
+    .filter((slug) => getProject(slug))
+    .map((slug) => ({ slug }));
 }
 
 export async function generateMetadata({
@@ -37,22 +38,14 @@ export default async function CaseStudyPage({
 
   return (
     <article className="pb-16">
-      <div className="py-28">
-        <Container panel>
-          <ProjectCover
-            src={project.cover}
-            alt={`${project.title} visual`}
-            priority
-            className="mb-10 aspect-[16/9]"
-          />
-          <p className="text-[11px] uppercase tracking-[0.28em] text-signal">{study.eyebrow}</p>
-          <h1 className="display mt-8 max-w-5xl text-5xl leading-[0.95] text-mist sm:text-7xl">
-            {project.title}
-          </h1>
-          <p className="mt-8 max-w-2xl text-xl leading-snug text-mist-muted">{project.positioning}</p>
+      <div className="py-16">
+        <Container>
+          <p className="text-[11px] uppercase tracking-[0.28em] text-mist-faint">{study.eyebrow}</p>
+          <h1 className="display mt-4 max-w-4xl text-4xl text-mist sm:text-5xl">{project.title}</h1>
+          <p className="mt-5 max-w-2xl text-lg leading-snug text-mist-muted">{project.positioning}</p>
         </Container>
       </div>
-      <Container panel className="mb-12 mt-4 grid gap-16 lg:grid-cols-[220px_1fr]">
+      <Container className="mb-12 grid gap-12 lg:grid-cols-[220px_1fr]">
         <aside className="space-y-5 text-sm text-mist-muted lg:sticky lg:top-28 lg:self-start">
           <p>{study.classification}</p>
           {project.github ? (

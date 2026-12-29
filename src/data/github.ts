@@ -41,7 +41,7 @@ export const fallbackRepos: RepoCard[] = [
   {
     name: "DRIFT",
     description:
-      "AI-powered location life report generator — search any city and get real data, vibe scores, and immersive narratives.",
+      "AI-powered location life report generator. Search any city and get real data, vibe scores, and immersive narratives.",
     htmlUrl: "https://github.com/isjustabhi/DRIFT",
     homepage: "https://drift-life.vercel.app/",
     language: "JavaScript",

@@ -54,7 +54,7 @@ export function CourtField() {
       />
       <p className="relative z-10 max-w-sm p-6 text-sm text-mist-muted">
         {smashes >= 5
-          ? "15–love. Still not a ranking — just a shuttle and a grin."
+          ? "15-love. Still not a ranking, just a shuttle and a grin."
           : "Move across the court. Tap the lines a few times if you want the easter egg."}
       </p>
     </div>

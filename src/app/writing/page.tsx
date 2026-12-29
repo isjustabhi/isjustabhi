@@ -7,7 +7,7 @@ export const revalidate = 3600;
 
 export const metadata: Metadata = {
   title: "Writing",
-  description: "Journal notes by Abhi — actual Medium posts from @isjustabhi.",
+  description: "Journal notes by Abhi. Actual Medium posts from @isjustabhi.",
   alternates: { canonical: "/writing" },
 };
 
@@ -15,9 +15,9 @@ export default async function WritingPage() {
   const posts = await getMediumPosts();
 
   return (
-    <div className="py-28">
+    <div className="py-16">
       <Container panel>
-        <p className="text-[11px] uppercase tracking-[0.28em] text-signal">Writing</p>
+        <p className="text-[11px] uppercase tracking-[0.28em] text-mist-faint">Writing</p>
         <h1 className="display mt-6 max-w-3xl text-5xl text-mist sm:text-7xl">
           What I&apos;m building, learning, and thinking about.
         </h1>

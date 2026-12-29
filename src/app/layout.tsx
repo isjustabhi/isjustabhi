@@ -1,8 +1,6 @@
-import { CinematicIntro } from "@/components/layout/CinematicIntro";
 import { CommandPalette } from "@/components/layout/CommandPalette";
 import { Footer } from "@/components/layout/Footer";
 import { Nav } from "@/components/layout/Nav";
-import { ProgressBar } from "@/components/layout/ProgressBar";
 import { Providers } from "@/components/providers";
 import { profile } from "@/data/profile";
 import { publications } from "@/data/publications";
@@ -25,19 +23,19 @@ export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
     default: site.title,
-    template: `%s · isjustabhi`,
+    template: `%s · Abhi`,
   },
   description: site.description,
   keywords: [
     "Abhiram Varma",
     "Abhiram Nandimandalam",
-    "AI Engineer",
+    "Applied AI Engineer",
     "Data Scientist",
     "isjustabhi",
     "Abhi",
     "LLM-HyPZ",
     "University of Arizona",
-    "badminton",
+    "bioinformatics",
   ],
   authors: [{ name: profile.fullName, url: site.url }],
   openGraph: {
@@ -64,8 +62,13 @@ const personJsonLd = {
   alternateName: ["Abhiram Varma", "Abhi", "isjustabhi"],
   jobTitle: profile.officialTitle,
   affiliation: {
-    "@type": "CollegeOrUniversity",
-    name: "University of Arizona",
+    "@type": "ResearchOrganization",
+    name: profile.labName,
+    url: profile.links.lsch,
+    parentOrganization: {
+      "@type": "CollegeOrUniversity",
+      name: "University of Arizona",
+    },
   },
   email: profile.emails.professional,
   url: site.url,
@@ -75,6 +78,8 @@ const personJsonLd = {
     profile.links.scholar,
     profile.links.orcid,
     profile.links.university,
+    profile.links.lsch,
+    profile.links.mithra,
     profile.links.medium,
   ],
 };
@@ -91,13 +96,10 @@ const articleJsonLd = publications
     url: `https://doi.org/${pub.doi}`,
   }));
 
-const introScript = `try{if(sessionStorage.getItem('isjustabhi-intro-a')==='1')document.documentElement.dataset.intro='done'}catch(e){}`;
-
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className="dark" suppressHydrationWarning>
       <body className={`${sans.variable} ${mono.variable} bg-ink text-mist antialiased`}>
-        <script dangerouslySetInnerHTML={{ __html: introScript }} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{
@@ -105,8 +107,6 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           }}
         />
         <Providers>
-          <CinematicIntro />
-          <ProgressBar />
           <Nav />
           <CommandPalette />
           <div className="flex min-h-screen flex-col">

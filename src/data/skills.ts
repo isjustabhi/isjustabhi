@@ -1,137 +1,87 @@
 export const skillGroups = [
   {
-    id: "genai",
-    title: "Generative AI & NLP",
+    id: "ai",
+    title: "Artificial Intelligence",
     items: [
       {
-        name: "Large language models",
-        evidence: "PersonaeAI (Claude); LLM-HyPZ; systematic review coder; private PDF QA",
+        name: "Generative AI & LLMs",
+        evidence: "PersonaeAI, systematic review processor, LSCH research applications",
       },
       {
-        name: "RAG & semantic retrieval",
-        evidence: "LLM-HyPZ RAG/embedding work; private PDF QA",
+        name: "RAG & semantic search",
+        evidence: "GRA RAG system with Llama 3 70B, LangChain, and FAISS; LSCH Variable Explorer",
       },
       {
-        name: "Prompt engineering",
-        evidence: "LLM-HyPZ classification/summarization; systematic-review configurable prompts",
+        name: "Prompting, embeddings, synthetic data",
+        evidence: "LLM-HyPZ retrieval; PersonaeAI synthetic survey experiments",
       },
       {
-        name: "Vector embeddings",
-        evidence: "OpenAI embeddings + clustering in LLM-HyPZ; resume lists vector embeddings / semantic retrieval",
+        name: "Multimodal AI",
+        evidence: "Rural Health Kiosk: voice, text, and avatar interaction",
+      },
+    ],
+  },
+  {
+    id: "models",
+    title: "AI Models & Frameworks",
+    items: [
+      {
+        name: "OpenAI API, Anthropic API, Claude",
+        evidence: "PersonaeAI, systematic review processor, GRA retrieval workflows",
       },
       {
-        name: "Classical NLP",
-        evidence: "TF-IDF on Housing student-care records; NLP graduate certificate",
+        name: "Llama 3 70B, MedGemma, LangChain, FAISS",
+        evidence: "GRA RAG system; Rural Health Kiosk; LLM-HyPZ",
+      },
+    ],
+  },
+  {
+    id: "bio",
+    title: "Bioinformatics",
+    items: [
+      {
+        name: "DNA methylation & EWAS",
+        evidence: "LSCH MethylationEPIC v2.0 pipelines; 1,204 samples; 766,910 CpG sites",
+      },
+      {
+        name: "Biological aging",
+        evidence: "DNAm GrimAge2 and DunedinPACE in the current LSCH role",
+      },
+      {
+        name: "ComBat, PCA, HPC",
+        evidence: "Batch correction and high-dimensional analysis on university HPC",
       },
     ],
   },
   {
     id: "stats",
-    title: "Statistics & Modeling",
+    title: "Statistical Methods",
     items: [
       {
-        name: "Mixed-effects models",
-        evidence: "LSCH power/sensitivity Shiny app with simr and lme4",
+        name: "Regression, PCA, multilevel models",
+        evidence: "AVA, sensitivity analysis, methylation pipelines",
       },
       {
-        name: "Associational methods",
-        evidence: "AVA: semi-partial R², incremental validity, bootstrap indirect associations, 12-pattern framework",
-      },
-      {
-        name: "Power & sensitivity analysis",
-        evidence: "Simulation-based evaluation for hierarchical, clustered, and twin datasets",
-      },
-      {
-        name: "Hypothesis testing & regression",
-        evidence: "Listed on latest CV; used across LSCH and campus analytics roles",
+        name: "Bootstrap, power analysis, survey analytics",
+        evidence: "PersonaeAI fidelity tests; twin-pair power Shiny app; Campus Health surveys",
       },
     ],
   },
   {
-    id: "data-eng",
-    title: "Programming & Data",
+    id: "software",
+    title: "Software & Analytics",
     items: [
       {
-        name: "Python",
-        evidence: "PersonaeAI, systematic-review-processor, Housing NLP, research pipelines",
+        name: "Python, R, SQL, JavaScript",
+        evidence: "Research software, Shiny apps, Housing ETL, full-stack RAG demo",
       },
       {
-        name: "R",
-        evidence: "AVA and sensitivity Shiny apps; LSCH statistical workflows",
+        name: "Flask, React, R Shiny, Streamlit",
+        evidence: "Document QA app; AVA; PersonaeAI dashboards",
       },
       {
-        name: "SQL / Microsoft SQL Server",
-        evidence: "Housing & Campus Health ETL from SQL Server, SIS, and institutional platforms",
-      },
-      {
-        name: "ETL pipelines",
-        evidence: "Automated cleaning, QA, validation, and scheduled reporting for Housing OASI",
-      },
-      {
-        name: "Pandas / NumPy",
-        evidence: "Listed on latest CV; used in PersonaeAI and analytics workflows",
-      },
-    ],
-  },
-  {
-    id: "viz",
-    title: "Visualization & Apps",
-    items: [
-      {
-        name: "Tableau",
-        evidence: "10+ Housing dashboards; Campus Health; MeeBuddy rural KPIs",
-      },
-      {
-        name: "Power BI",
-        evidence: "Campus Health dashboards; Microsoft Power BI Data Analyst Associate",
-      },
-      {
-        name: "R Shiny",
-        evidence: "Private AVA and Sensitivity Analysis applications for LSCH",
-      },
-      {
-        name: "Streamlit / Plotly",
-        evidence: "PersonaeAI research dashboards for distributions and agreement",
-      },
-    ],
-  },
-  {
-    id: "fullstack",
-    title: "Full Stack",
-    items: [
-      {
-        name: "React + TypeScript",
-        evidence: "ReviewIQ, AI Student Care, AI Interview System",
-      },
-      {
-        name: "Next.js / Vite",
-        evidence: "Multiple deployed demos on Vercel",
-      },
-      {
-        name: "Python APIs",
-        evidence: "FastAPI systematic-review-processor; EarlyEco backend contributor",
-      },
-    ],
-  },
-  {
-    id: "research-eng",
-    title: "Research Engineering",
-    items: [
-      {
-        name: "Reproducible research software",
-        evidence: "AVA, sensitivity analysis, PersonaeAI, systematic-review-processor",
-      },
-      {
-        name: "Bioinformatics",
-        evidence: "Current LSCH title includes bioinformatics; DNA methylation pipeline maintained in role",
-      },
-      {
-        name: "Human-in-the-loop evaluation",
-        evidence: "PersonaeAI human-vs-synthetic experiments; LLM-HyPZ expert-guided prompting",
-      },
-      {
-        name: "Responsible data handling",
-        evidence: "Campus Health and Housing work under institutional privacy procedures",
+        name: "Tableau, Power BI, SQL Server, ETL",
+        evidence: "10+ Housing dashboards; Campus Health reporting",
       },
     ],
   },

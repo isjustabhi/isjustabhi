@@ -3,7 +3,7 @@ import { Container } from "@/components/ui/Container";
 
 export default function NotFound() {
   return (
-    <Container panel className="mt-28 flex min-h-[60vh] flex-col justify-center">
+    <Container className="mt-16 flex min-h-[60vh] flex-col justify-center">
       <p className="text-[11px] uppercase tracking-[0.28em] text-signal">Out of bounds</p>
       <h1 className="display mt-6 max-w-2xl text-6xl text-mist sm:text-7xl">
         The shuttle landed off the court.

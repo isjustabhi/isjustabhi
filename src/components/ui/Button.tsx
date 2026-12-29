@@ -4,11 +4,11 @@ import type { ReactNode } from "react";
 
 const variants = {
   primary:
-    "rounded-full bg-mist px-6 py-2.5 text-sm font-bold text-ink shadow-lg transition hover:bg-white active:scale-95 dark:hover:bg-zinc-100",
+    "rounded-full bg-signal px-5 py-2.5 text-sm font-semibold text-white transition hover:opacity-90 dark:text-[#07090d]",
   secondary:
-    "rounded-full border border-ink-line bg-ink-elevated/40 px-6 py-2.5 text-sm font-medium text-mist backdrop-blur-xl transition hover:border-mist/40",
+    "rounded-full border border-ink-line bg-ink-elevated px-5 py-2.5 text-sm font-medium text-mist transition hover:border-mist/30",
   ghost:
-    "rounded-full px-5 py-2.5 text-sm font-medium text-mist-muted underline-offset-[6px] transition hover:text-mist hover:underline",
+    "rounded-full px-4 py-2.5 text-sm font-medium text-mist-muted underline-offset-[6px] transition hover:text-mist hover:underline",
 };
 
 export function Button({
@@ -26,14 +26,14 @@ export function Button({
 }) {
   const classes = cn("inline-flex items-center justify-center focus-ring", variants[variant], className);
 
-  if (external) {
+  if (external || href.startsWith("mailto:")) {
     const isFile = /\.(pdf|png|jpg|jpeg|svg|zip)$/i.test(href);
     return (
       <a
         href={href}
         className={classes}
-        target={isFile ? undefined : "_blank"}
-        rel={isFile ? undefined : "noreferrer"}
+        target={isFile || href.startsWith("mailto:") ? undefined : "_blank"}
+        rel={isFile || href.startsWith("mailto:") ? undefined : "noreferrer"}
         download={isFile || undefined}
       >
         {children}

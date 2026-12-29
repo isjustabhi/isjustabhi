@@ -4,59 +4,61 @@ import { Container } from "@/components/ui/Container";
 import { profile } from "@/data/profile";
 
 const links = [
-  { label: "University email", href: `mailto:${profile.emails.university}` },
   { label: "GitHub", href: profile.links.github },
   { label: "LinkedIn", href: profile.links.linkedin },
   { label: "Google Scholar", href: profile.links.scholar },
-  { label: "ORCID", href: profile.links.orcid },
   { label: "Medium", href: profile.links.medium },
   { label: "UA Psychology", href: profile.links.university },
+  { label: "LSCH lab", href: profile.links.lsch },
+  { label: "MITHRA Lab", href: profile.links.mithra },
 ];
 
 export function Contact() {
   return (
-    <section id="contact" className="scroll-mt-24 py-4 sm:py-5">
-      <Container panel>
-        <p className="text-[11px] uppercase tracking-[0.28em] text-signal">10 · Contact</p>
-        <h2 className="display mt-6 max-w-4xl text-5xl text-mist sm:text-7xl">
+    <section id="contact" className="py-16">
+      <Container>
+        <p className="text-[11px] uppercase tracking-[0.22em] text-mist-faint">Contact</p>
+        <h1 className="display mt-4 max-w-3xl text-4xl text-mist sm:text-5xl">
           Collaborations, roles, and a conversation.
-        </h2>
-        <p className="mt-6 max-w-2xl text-lg leading-relaxed text-mist-muted">
-          Open to AI engineer, applied scientist, ML engineer, research engineer, and data scientist
-          roles where systems meet real data and real users.
+        </h1>
+        <p className="mt-5 max-w-2xl text-base leading-relaxed text-mist-muted">
+          Open to applied AI, data science, and computational research roles where systems meet
+          real data and real people.
         </p>
         <a
-          href={`mailto:${profile.emails.university}`}
-          className="display mt-12 block break-all text-3xl text-mist transition-colors hover:text-signal sm:text-5xl"
+          href={`mailto:${profile.emails.professional}`}
+          className="mt-8 block break-all text-2xl text-mist transition-colors hover:text-signal sm:text-3xl"
         >
-          {profile.emails.university}
+          {profile.emails.professional}
         </a>
-        <p className="mt-4 text-sm text-mist-muted">{profile.phone}</p>
         <div className="mt-8 flex flex-wrap gap-3">
           <Button href={profile.links.appointment} external>
             Book an appointment
           </Button>
-          <Button href={profile.links.resume} variant="secondary" external>
-            Download resume
+          <Button href={profile.links.linkedin} variant="secondary" external>
+            LinkedIn
           </Button>
-          <Button href={profile.links.cv} variant="ghost" external>
-            Download CV
+          <Button href={profile.links.github} variant="ghost" external>
+            GitHub
+          </Button>
+          <Button href={profile.links.resume} variant="ghost">
+            Resume
           </Button>
         </div>
-        <div className="mt-10 flex flex-wrap gap-x-6 gap-y-3 text-sm">
+        <div className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-sm">
           {links.map((link) => (
             <a
               key={link.label}
               href={link.href}
               className="border-b border-ink-line pb-1 text-mist-muted hover:text-mist"
-              target={link.href.startsWith("http") ? "_blank" : undefined}
-              rel={link.href.startsWith("http") ? "noreferrer" : undefined}
+              target="_blank"
+              rel="noreferrer"
             >
               {link.label}
             </a>
           ))}
         </div>
-        <div className="mt-16">
+        <div className="mt-14">
           <AskAbhiram />
         </div>
       </Container>

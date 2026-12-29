@@ -4,22 +4,21 @@ import { skillGroups } from "@/data/skills";
 
 export function Expertise() {
   return (
-    <section id="expertise" className="scroll-mt-24 py-4 sm:py-5">
-      <Container panel>
+    <section id="expertise" className="border-t border-ink-line py-16">
+      <Container>
         <SectionHeading
-          index="05"
-          eyebrow="Expertise"
+          eyebrow="Skills"
           title="Capability, shown through evidence."
-          description="No percentage bars. Each item points to a paper, repository, or verified role from the latest resume."
+          description="Each item points to work on the updated resume."
         />
-        <div className="mt-12 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
+        <div className="mt-10 grid gap-8 md:grid-cols-2 xl:grid-cols-3">
           {skillGroups.map((group) => (
-            <article key={group.id} className="border-t border-ink-line pt-6">
-              <h3 className="display text-2xl text-mist">{group.title}</h3>
-              <ul className="mt-5 space-y-4">
+            <article key={group.id} className="border-t border-ink-line pt-5">
+              <h3 className="text-lg font-semibold text-mist">{group.title}</h3>
+              <ul className="mt-4 space-y-3">
                 {group.items.map((item) => (
                   <li key={item.name}>
-                    <p className="text-sm font-medium text-signal">{item.name}</p>
+                    <p className="text-sm font-medium text-mist">{item.name}</p>
                     <p className="mt-1 text-sm leading-relaxed text-mist-muted">{item.evidence}</p>
                   </li>
                 ))}

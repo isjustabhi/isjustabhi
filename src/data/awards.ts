@@ -12,13 +12,13 @@ export const awards = [
   {
     id: "colab",
     title: "Co-Lab Award for Graduate Capstone",
-    org: "University of Arizona iShowcase · Applied Research & Industry Impact",
+    org: "University of Arizona · Applied Research & Industry Impact",
     year: "Spring 2026",
     description:
-      "Team award for a Spring 2026 graduate capstone in Applied Research & Industry Impact. Public evidence currently comes from LinkedIn and the GitHub profile; an official iShowcase winners page was not located.",
+      "Team award for the Rural Health Kiosk graduate capstone, Applied Research & Industry Impact.",
     href: "https://infosci.arizona.edu/ishowcase",
     verified: false,
-    sourceNote: "Self-published LinkedIn announcement; official winner listing not found.",
+    sourceNote: "Listed on the updated resume.",
   },
 ] as const;
 
@@ -27,14 +27,28 @@ export const certifications = [
     id: "powerbi",
     title: "Microsoft Certified: Power BI Data Analyst Associate",
     org: "Microsoft",
-    href: "https://www.credly.com/badges/7d548279-64fd-4a90-80e8-f7c25cb9ef82/linked_in_profile",
-    note: "LinkedIn lists issue date March 2023, expiry March 2024. Confirm whether the credential is currently active.",
+    href: "https://www.credly.com/users/abhiramvarma",
+    note: "Listed on the updated resume.",
   },
   {
     id: "google-data",
-    title: "Google Data Analytics Certificate",
-    org: "Google / Coursera",
+    title: "Google Data Analytics Professional Certificate",
+    org: "Google",
     href: "https://www.credly.com/users/abhiramvarma",
-    note: "Listed on the public GitHub profile and Credly user page; badge ID not independently copied here.",
+    note: "Listed on the updated resume.",
+  },
+  {
+    id: "aws",
+    title: "AWS Academy Graduate – AWS Academy Cloud Architecting",
+    org: "AWS Academy",
+    href: "https://www.credly.com/users/abhiramvarma",
+    note: "Listed on the updated resume.",
+  },
+  {
+    id: "tableau",
+    title: "Data Science with Tableau",
+    org: "Tableau",
+    href: "https://public.tableau.com/app/profile/abhiramvarma",
+    note: "Listed on the updated resume.",
   },
 ] as const;

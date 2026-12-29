@@ -1,73 +1,80 @@
-"use client";
-
-import { BrandMark } from "@/components/layout/BrandMark";
-import { HeroField } from "@/components/layout/HeroField";
-import { useIntroReady } from "@/components/ui/BuildIn";
 import { Button } from "@/components/ui/Button";
+import { Portrait } from "@/components/ui/Portrait";
 import { profile } from "@/data/profile";
-import { build, staggerBuild } from "@/lib/motion";
-import { motion, useReducedMotion } from "motion/react";
 import Link from "next/link";
 
+const paths = [
+  {
+    href: "/projects",
+    label: "Work",
+    line: "RAG systems, research tools, and pipelines.",
+  },
+  {
+    href: "/experience",
+    label: "Experience",
+    line: "Full-time Scientific Analyst at LSCH.",
+  },
+  {
+    href: "/research",
+    label: "Research",
+    line: "Three works, including IEEE and PsyArXiv.",
+  },
+];
+
 export function Hero() {
-  const reduce = useReducedMotion();
-  const ready = useIntroReady();
-  const play = Boolean(reduce) || ready;
-
   return (
-    <section id="home" className="relative min-h-[88dvh] overflow-hidden bg-[#000510] text-white sm:min-h-[92dvh]">
-      <HeroField />
-
-      {/* Floating mark — matches reference top-left A */}
-      <div className="absolute left-5 top-6 z-20 sm:left-8 sm:top-8 md:left-10 md:top-10">
-        <Link
-          href="/"
-          className="inline-flex text-white focus-ring rounded-md"
-          aria-label="isjustabhi home"
-        >
-          <BrandMark size={42} />
-        </Link>
-      </div>
-
-      <div className="relative z-10 mx-auto flex min-h-[88dvh] w-full max-w-site flex-col justify-center px-5 pb-14 pt-24 sm:min-h-[92dvh] sm:px-8 lg:px-10">
-        <motion.div
-          variants={reduce ? undefined : staggerBuild}
-          initial={reduce ? undefined : "hidden"}
-          animate={play && !reduce ? "show" : reduce ? undefined : "hidden"}
-          className="max-w-3xl"
-        >
-          <motion.h1
-            variants={build}
-            className="font-sans text-[clamp(4.8rem,18vw,11rem)] font-bold leading-[0.85] tracking-[-0.06em] text-white"
-          >
-            Abhi<span className="text-white">.</span>
-          </motion.h1>
-          <motion.p
-            variants={build}
-            className="mt-7 max-w-md text-base leading-relaxed text-white/70 sm:mt-8 sm:text-lg"
-          >
-            {profile.heroLine}
-          </motion.p>
-          <motion.div variants={build} className="mt-9 flex flex-wrap items-center gap-3">
-            <Button href="#work">See the work</Button>
-            <Button
-              href={profile.links.resume}
-              variant="secondary"
-              external
-              className="border-white/15 bg-white/5 text-white hover:border-white/30"
+    <section id="home">
+      <div className="mx-auto flex min-h-[calc(100dvh-4rem)] w-full max-w-site flex-col justify-center px-5 py-12 sm:px-8">
+        <div className="grid items-center gap-10 lg:grid-cols-[minmax(240px,360px)_1fr] lg:gap-14">
+          <Portrait
+            priority
+            className="mx-auto aspect-[5/4] w-full max-w-[360px] lg:mx-0 lg:aspect-[4/5] lg:max-w-none"
+          />
+          <div>
+            <p className="text-sm font-medium text-mist-muted">{profile.headline}</p>
+            <h1 className="display mt-3 text-5xl text-mist sm:text-6xl">Hi, I&apos;m Abhi.</h1>
+            <p className="mt-3 text-lg text-mist">{profile.professionalName}</p>
+            <p className="mt-1 text-sm text-mist-muted">
+              {profile.officialTitle} · {profile.employment} ·{" "}
+              <a
+                href={profile.links.lsch}
+                target="_blank"
+                rel="noreferrer"
+                className="text-signal underline-offset-4 hover:underline"
+              >
+                {profile.labName}
+              </a>
+              , University of Arizona
+            </p>
+            <p className="mt-6 max-w-2xl text-lg leading-relaxed text-mist-muted">{profile.heroLine}</p>
+            <p className="mt-4 max-w-2xl text-base leading-relaxed text-mist-muted">{profile.mission}</p>
+            <p className="mt-5 text-sm text-mist-faint">
+              {profile.location} · M.S. Data Science, GPA 4.0 · {profile.scholarMetrics.publications}{" "}
+              publications
+            </p>
+            <div className="mt-8 flex flex-wrap gap-3">
+              <Button href="/projects">See the work</Button>
+              <Button href="/about" variant="secondary">
+                About me
+              </Button>
+              <Button href={profile.links.appointment} variant="ghost" external>
+                Book time
+              </Button>
+            </div>
+          </div>
+        </div>
+        <div className="mt-12 grid gap-4 border-t border-ink-line pt-8 md:grid-cols-3">
+          {paths.map((item) => (
+            <Link
+              key={item.href}
+              href={item.href}
+              className="rounded-2xl border border-ink-line bg-ink-surface px-5 py-4 transition hover:border-mist/30"
             >
-              Resume
-            </Button>
-            <Button href="/beyond-code" variant="ghost" className="text-white/70 hover:text-white">
-              Beyond the code
-            </Button>
-          </motion.div>
-        </motion.div>
-      </div>
-
-      {/* Mobile-safe scroll cue */}
-      <div className="pointer-events-none absolute bottom-8 left-1/2 z-10 -translate-x-1/2 text-[10px] font-semibold uppercase tracking-[0.35em] text-white/35">
-        scroll
+              <p className="text-sm font-medium text-mist">{item.label}</p>
+              <p className="mt-2 text-sm leading-relaxed text-mist-muted">{item.line}</p>
+            </Link>
+          ))}
+        </div>
       </div>
     </section>
   );

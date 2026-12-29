@@ -29,13 +29,12 @@ export default function ProjectsPage() {
   }, [filter, query]);
 
   return (
-    <div className="py-28">
-      <Container panel>
-        <p className="text-[11px] uppercase tracking-[0.28em] text-signal">Archive</p>
-        <h1 className="display mt-6 text-5xl text-mist sm:text-7xl">All public work.</h1>
+    <div className="py-16">
+      <Container>
+        <p className="text-[11px] uppercase tracking-[0.22em] text-mist-faint">Work</p>
+        <h1 className="display mt-4 text-4xl text-mist sm:text-5xl">Selected work.</h1>
         <p className="mt-4 max-w-2xl text-mist-muted">
-          Search and filter the inspectable record. Prototype, research, and demo statuses are
-          explicit.
+          Research software, pipelines, and applied AI systems.
         </p>
         <div className="mt-8 flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex flex-wrap gap-2">
@@ -45,9 +44,7 @@ export default function ProjectsPage() {
                 type="button"
                 onClick={() => setFilter(item.id)}
                 className={`rounded-full border px-3 py-1.5 text-xs uppercase tracking-[0.14em] ${
-                  filter === item.id
-                    ? "border-mist text-mist"
-                    : "border-ink-line text-mist-muted"
+                  filter === item.id ? "border-mist text-mist" : "border-ink-line text-mist-muted"
                 }`}
               >
                 {item.label}
@@ -61,9 +58,9 @@ export default function ProjectsPage() {
             className="h-10 rounded-full border border-ink-line bg-transparent px-4 text-sm text-mist outline-none focus:border-signal"
           />
         </div>
-        <div className="mt-10 grid gap-6">
-          {visible.map((project) => (
-            <ProjectCard key={project.slug} project={project} />
+        <div className="mt-8">
+          {visible.map((project, index) => (
+            <ProjectCard key={project.slug} project={project} index={index} />
           ))}
         </div>
       </Container>

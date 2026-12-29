@@ -1,8 +1,8 @@
 "use client";
 
-import { BuildIn } from "@/components/ui/BuildIn";
 import { Container } from "@/components/ui/Container";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { profile } from "@/data/profile";
 import { publications } from "@/data/publications";
 import { copyText } from "@/lib/utils";
 import { useState } from "react";
@@ -11,38 +11,26 @@ export function Research() {
   const [copied, setCopied] = useState<string | null>(null);
 
   return (
-    <section id="research" className="scroll-mt-24 py-4 sm:py-5">
-      <Container panel>
+    <section id="research" className="py-16">
+      <Container>
         <SectionHeading
-          index="04"
           eyebrow="Research"
-          title="Published work, with the citation you can copy."
-          description="LLM-HyPZ is the flagship paper. Bibliographic details come from IEEE Xplore, Crossref, and arXiv."
+          title="Three works, with citations you can copy."
+          description={`Google Scholar snapshot: ${profile.scholarMetrics.publications} publications, ${profile.scholarMetrics.citations} citations, h-index ${profile.scholarMetrics.hIndex}.`}
         />
-        <div className="mt-12 grid gap-6">
+        <div className="mt-10">
           {publications.map((pub) => (
-            <BuildIn key={pub.id}>
-            <article
-              className="border-t border-ink-line py-10"
-            >
-              <div className="flex flex-wrap items-center gap-3 text-[11px] uppercase tracking-[0.18em] text-signal">
+            <article key={pub.id} className="border-t border-ink-line py-8">
+              <div className="flex flex-wrap items-center gap-3 text-[11px] uppercase tracking-[0.18em] text-mist-faint">
                 <span>{pub.year}</span>
                 <span>{pub.type}</span>
                 {pub.featured ? <span>Featured</span> : null}
               </div>
-              <h3 className="display mt-4 max-w-4xl text-2xl text-mist">{pub.title}</h3>
-              <p className="mt-3 text-sm text-mist-muted">{pub.authors.join(", ")}</p>
+              <h3 className="display mt-3 max-w-4xl text-2xl text-mist">{pub.title}</h3>
+              <p className="mt-2 text-sm text-mist-muted">{pub.authors.join(", ")}</p>
               <p className="mt-2 text-sm text-mist">{pub.venue}</p>
-              <p className="mt-5 max-w-3xl text-sm leading-relaxed text-mist-muted">
-                {pub.abstract}
-              </p>
-              {pub.contribution ? (
-                <p className="mt-4 max-w-3xl text-sm leading-relaxed text-mist-muted">
-                  <span className="text-mist">Contribution. </span>
-                  {pub.contribution}
-                </p>
-              ) : null}
-              <div className="mt-6 flex flex-wrap gap-4 text-sm">
+              <p className="mt-4 max-w-3xl text-sm leading-relaxed text-mist-muted">{pub.abstract}</p>
+              <div className="mt-5 flex flex-wrap gap-4 text-sm">
                 {pub.arxiv ? (
                   <a href={pub.arxiv} className="text-signal" target="_blank" rel="noreferrer">
                     arXiv
@@ -58,11 +46,6 @@ export function Research() {
                     DOI
                   </a>
                 ) : null}
-                {pub.pdf ? (
-                  <a href={pub.pdf} className="text-mist-muted hover:text-signal" target="_blank" rel="noreferrer">
-                    PDF / OSF
-                  </a>
-                ) : null}
                 <button
                   type="button"
                   className="text-mist-muted hover:text-signal"
@@ -76,7 +59,6 @@ export function Research() {
                 </button>
               </div>
             </article>
-            </BuildIn>
           ))}
         </div>
       </Container>
