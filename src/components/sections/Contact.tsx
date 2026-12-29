@@ -5,6 +5,7 @@ import { profile } from "@/data/profile";
 
 const links = [
   { label: "GitHub", href: profile.links.github },
+  { label: "GitHub Pages", href: profile.links.githubPages },
   { label: "LinkedIn", href: profile.links.linkedin },
   { label: "Google Scholar", href: profile.links.scholar },
   { label: "Medium", href: profile.links.medium },

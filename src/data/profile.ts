@@ -42,6 +42,7 @@ export const profile = {
   },
   links: {
     github: "https://github.com/isjustabhi",
+    githubPages: "https://isjustabhi.github.io/",
     linkedin: "https://www.linkedin.com/in/isjustabhi",
     scholar: "https://scholar.google.com/citations?user=nhEzRmAAAAAJ",
     orcid: "https://orcid.org/0009-0006-6061-9624",

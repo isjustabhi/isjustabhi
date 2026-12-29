@@ -43,6 +43,14 @@ export function Footer() {
           <a href={profile.links.lsch} target="_blank" rel="noreferrer" className="hover:text-mist">
             Lab
           </a>
+          <a
+            href={profile.links.githubPages}
+            target="_blank"
+            rel="noreferrer"
+            className="hover:text-mist"
+          >
+            GitHub Pages
+          </a>
         </div>
       </div>
     </footer>

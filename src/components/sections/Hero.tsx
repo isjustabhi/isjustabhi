@@ -75,6 +75,17 @@ export function Hero() {
             </Link>
           ))}
         </div>
+        <p className="mt-6 text-sm text-mist-muted">
+          Also on{" "}
+          <a
+            href={profile.links.githubPages}
+            target="_blank"
+            rel="noreferrer"
+            className="text-signal underline-offset-4 hover:underline"
+          >
+            GitHub Pages
+          </a>
+        </p>
       </div>
     </section>
   );

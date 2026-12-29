@@ -60,7 +60,7 @@ export const knowledgeBase: KnowledgeEntry[] = [
     questions: ["How can I contact him?"],
     keywords: ["contact", "email", "linkedin", "hire", "github", "resume"],
     answer:
-      "Email: abhivn.connect@gmail.com. Book time: calendly.com/isjustabhi. LinkedIn: linkedin.com/in/isjustabhi. GitHub: github.com/isjustabhi. Site: isjustabhi.com.",
+      "Email: abhivn.connect@gmail.com. Book time: calendly.com/isjustabhi. LinkedIn: linkedin.com/in/isjustabhi. GitHub: github.com/isjustabhi. GitHub Pages: isjustabhi.github.io. Site: isjustabhi.com.",
   },
 ];
 
