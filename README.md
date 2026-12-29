@@ -1,14 +1,14 @@
 <div align="center">
 
 <a href="https://isjustabhi.com">
-  <img src="./assets/brand/hero-banner.svg" alt="Abhi — isjustabhi" width="100%" />
+  <img src="./assets/brand/hero-banner.svg" alt="Abhi, Scientific Analyst at LSCH" width="100%" />
 </a>
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=HI+I'M+ABHI;DATA+SCIENTIST+%2B+AGENTIC+AI+ENGINEER;MS+DATA+SCIENCE+%40+UARIZONA;BUILDING+AGENTS+THAT+SHIP;RESEARCH+SOFTWARE+THAT+HOLDS+UP;JUST+ABHI.+CHASING+IDEAS.)](https://isjustabhi.com)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&width=780&lines=HI+I'M+ABHI;SCIENTIFIC+ANALYST+%C2%B7+FULL-TIME;APPLIED+AI+%C2%B7+DATA+SCIENCE;LSCH+%C2%B7+UNIVERSITY+OF+ARIZONA;RESEARCH+SOFTWARE+THAT+HOLDS+UP)](https://isjustabhi.com)
 
 </div>
 
@@ -16,129 +16,109 @@
 
 <div align="center">
 
-```
- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
- ░  PLAYER ONE  ░  ABHI  ░  SELECT YOUR AGENT  ░░░░░░░░░
- ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
-```
-
-[![Portfolio](https://img.shields.io/badge/▶_SITE-isjustabhi.com-38BDF8?style=for-the-badge&labelColor=05080f&color=38BDF8)](https://isjustabhi.com)
-[![Calendly](https://img.shields.io/badge/▶_BOOK_TIME-Calendly-0EA5E9?style=for-the-badge&labelColor=05080f)](https://calendly.com/isjustabhi)
-[![LinkedIn](https://img.shields.io/badge/▶_LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05080f)](https://www.linkedin.com/in/isjustabhi)
-[![Email](https://img.shields.io/badge/▶_SAY_HI-abhiramn@arizona.edu-22c55e?style=for-the-badge&labelColor=05080f)](mailto:abhiramn@arizona.edu)
+[![Portfolio](https://img.shields.io/badge/SITE-isjustabhi.com-38BDF8?style=for-the-badge&labelColor=05080f&color=38BDF8)](https://isjustabhi.com)
+[![GitHub Pages](https://img.shields.io/badge/GITHUB_PAGES-isjustabhi.github.io-0EA5E9?style=for-the-badge&labelColor=05080f)](https://isjustabhi.github.io/)
+[![Calendly](https://img.shields.io/badge/BOOK_TIME-Calendly-0EA5E9?style=for-the-badge&labelColor=05080f)](https://calendly.com/isjustabhi)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=05080f)](https://www.linkedin.com/in/isjustabhi)
+[![Email](https://img.shields.io/badge/EMAIL-abhivn.connect%40gmail.com-22c55e?style=for-the-badge&labelColor=05080f)](mailto:abhivn.connect@gmail.com)
 
 </div>
 
 ---
 
-<img align="right" width="380" src="https://github-readme-stats.vercel.app/api?username=isjustabhi&show_icons=true&hide_border=true&bg_color=05080f&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&count_private=true&rank_icon=github&ring_color=0EA5E9" />
+### About
 
-### `> whoami`
+I'm Abhi, an interdisciplinary data scientist and applied AI engineer. I am a **Full-time Scientific Analyst, AI & Computational Research** at the [Laboratory for Social Connectedness & Health](https://relationshipshealth.com/), University of Arizona, under Professor David A. Sbarra.
 
-```python
-{
-  "name"     : "Abhiram Varma (Abhi)",
-  "brand"    : "isjustabhi",
-  "role"     : "Data Scientist + Agentic AI Engineer",
-  "day_job"  : "Scientific Analyst · LSCH · UA Psychology",
-  "school"   : "MS Data Science @ UArizona · NLP cert · GPA 4.0",
-  "focus"    : ["agentic AI", "RAG", "LLMs", "research software"],
-  "stack"    : ["Python", "R", "SQL", "Claude", "Shiny"],
-  "status"   : "OPEN TO ROLES ✅",
-  "location" : "Tucson AZ → Remote / Hybrid",
-  "after"    : "badminton when the laptop can wait"
-}
-```
+I build RAG systems, research software, and computational pipelines where AI has to meet real science and real people. M.S. in Data Science, GPA 4.0, and a Graduate Certificate in Natural Language Processing. Google Scholar snapshot: 3 publications, 16 citations, h-index 2.
 
-<br clear="right"/>
+Earlier, as a Graduate Research Assistant, I worked in [MITHRA Lab](https://sites.arizona.edu/yasaei/) under Dr. Rozhin Yasaei.
+
+- Site: [isjustabhi.com](https://isjustabhi.com)
+- GitHub Pages: [isjustabhi.github.io](https://isjustabhi.github.io/)
+- Lab: [relationshipshealth.com](https://relationshipshealth.com/)
+- UA Psychology: [directory](https://psychology.arizona.edu/person/abhiram-nandimandalam)
+- Scholar: [Google Scholar](https://scholar.google.com/citations?user=nhEzRmAAAAAJ)
+- ORCID: [0009-0006-6061-9624](https://orcid.org/0009-0006-6061-9624)
 
 ---
 
-### `> cat skills.txt`
+### Selected work
 
 <div align="center">
 
-| `LANGUAGES` | `AGENTIC AI` | `DATA / ML` |
-|:---:|:---:|:---:|
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![TS](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) | ![Claude](https://img.shields.io/badge/Claude-Anthropic-38BDF8?style=flat-square) ![RAG](https://img.shields.io/badge/RAG-Agents-0EA5E9?style=flat-square) ![LLM](https://img.shields.io/badge/LLMs-Prompting-6366F1?style=flat-square) ![Embeddings](https://img.shields.io/badge/Embeddings-Retrieval-22D3EE?style=flat-square) | ![Pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white) ![scikit](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white) ![lme4](https://img.shields.io/badge/lme4%2Fsimr-Mixed_models-22C55E?style=flat-square) |
-
-| `PRODUCT` | `VIZ` | `SHIP` |
-|:---:|:---:|:---:|
-| ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) | ![Shiny](https://img.shields.io/badge/R_Shiny-276DC3?style=flat-square&logo=r&logoColor=white) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white) ![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) |
-
-</div>
-
----
-
-### `> cat achievements.log`
-
-<div align="center">
-
-| 🏆 | Achievement | Details |
-|:---:|:---|:---|
-| 🎓 | **MS Data Science + NLP** | University of Arizona · GPA **4.0** · Spring 2026 Distinguished Graduate Scholar |
-| 🧪 | **Scientific Analyst** | LSCH · Data, AI & Bioinformatics under David A. Sbarra |
-| 📄 | **LLM-HyPZ** | IEEE ICDMW 2025 · LLM pipeline over **114,836** CVEs · [arXiv](https://arxiv.org/abs/2509.00647) |
-| 🤖 | **PersonaeAI** | Agentic synthetic survey pipeline · Claude + ANES 2024 |
-| 📚 | **Systematic Review Processor** | Literature coder scaled **20 → 309** papers · [repo](https://github.com/isjustabhi/systematic-review-processor) |
-| 📊 | **AVA + Sensitivity tools** | R Shiny research software for associational + mixed-model analysis |
-| 🏸 | **Beyond the code** | Badminton after hours · [isjustabhi.com](https://isjustabhi.com) |
-
-</div>
-
----
-
-### `> ls ~/selected_work`
-
-<div align="center">
-
-<a href="https://isjustabhi.com/#work">
+<a href="https://isjustabhi.com/projects">
   <img src="./assets/brand/work-grid.svg" alt="Selected work" width="100%" />
 </a>
 
-[![LLM-HyPZ](https://img.shields.io/badge/LLM--HyPZ-arxiv-38BDF8?style=flat-square)](https://arxiv.org/abs/2509.00647)
-[![PersonaeAI](https://img.shields.io/badge/PersonaeAI-site-6366F1?style=flat-square)](https://isjustabhi.com/#work)
-[![systematic-review](https://img.shields.io/badge/systematic--review-repo-22C55E?style=flat-square)](https://github.com/isjustabhi/systematic-review-processor)
+</div>
+
+| Project | What it is | Link |
+| --- | --- | --- |
+| **PersonaeAI** | LLM synthetic population research. 250 human profiles, 3,000 matched ANES 2024 responses. Exploratory. Source is not public. | [Work](https://isjustabhi.com/projects) |
+| **Systematic Review Processor** | LLM literature coding and extraction for LSCH. JSON and CSV exports. | [Repo](https://github.com/isjustabhi/systematic-review-processor) |
+| **LLM-HyPZ** | Hardware vulnerability research over 114,836 public CVE records. IEEE ICDMW 2025. | [arXiv](https://arxiv.org/abs/2509.00647) |
+| **DNA Methylation & Biological Aging Pipeline** | MethylationEPIC v2.0 pipeline. 1,204 samples and 766,910 CpG sites. | [Work](https://isjustabhi.com/projects) |
+| **Associational Variable Analysis** | R Shiny software for nonexperimental cross-sectional research. | [Live](https://abhiramn.shinyapps.io/associational-variable-analysis/) |
+| **Statistical Sensitivity & Power Analysis** | Simulation-based power analysis for multilevel and twin-pair models. | [Work](https://isjustabhi.com/projects) |
+| **LSCH Variable Explorer** | Semantic search across 977 research variables. | [Live](https://lsch-variable-explorer.onrender.com/) |
+| **Rural Health Kiosk** | Multimodal healthcare AI prototype. Co-Lab Award. Not a clinical product. | [Work](https://isjustabhi.com/projects) |
+
+---
+
+### Research
+
+Google Scholar snapshot: 3 publications, 16 citations, h-index 2.
+
+1. **LLM-HyPZ: Hardware Vulnerability Discovery Using an LLM-Assisted Hybrid Platform for Zero-Shot Knowledge Extraction and Refinement.** Yu-Zheng Lin, Sujan Ghimire, Abhiram Nandimandalam, et al. IEEE ICDMW 2025. [arXiv](https://arxiv.org/abs/2509.00647)
+2. **Multi-Class Skin Disease Classification: A Study of Transfer Learning Strategies for Deep Learning Models.** Paparao Mekala, et al., N. Abhiram Varma. International conference publication, 2024. [DOI](https://doi.org/10.1109/IConSCEPT61884.2024.10627847)
+3. **Altering Social Connections to Improve Health? A Preregistered Systematic Mapping of Experimental Evidence.** David A. Sbarra, et al. PsyArXiv preprint, August 2026. [DOI](https://doi.org/10.31234/osf.io/cnd26_v1)
+
+More on the [Research page](https://isjustabhi.com/research).
+
+---
+
+### Experience
+
+- **Jun 2026 to Present · Full-time.** Scientific Analyst, AI & Computational Research. University of Arizona, Laboratory for Social Connectedness & Health. Professor David A. Sbarra. [Lab site](https://relationshipshealth.com/)
+- **Aug 2025 to May 2026.** Data Scientist. University of Arizona, Housing & Residential Life.
+- **May 2025 to Aug 2025.** Data Analyst Intern. University of Arizona, Campus Health.
+- **Aug 2024 to Aug 2025.** Graduate Research Assistant, Applied AI & Cybersecurity. MITHRA Lab. [Lab site](https://sites.arizona.edu/yasaei/)
+
+Details: [Experience](https://isjustabhi.com/experience)
+
+---
+
+### Skills
+
+Evidence from the current work:
+
+- Generative AI and LLMs: PersonaeAI, systematic review processor, LSCH research applications
+- RAG and semantic search: GRA RAG system with Llama 3 70B, LangChain, and FAISS; LSCH Variable Explorer
+- Bioinformatics: MethylationEPIC v2.0, 1,204 samples, 766,910 CpG sites, DNAm GrimAge2, DunedinPACE
+- Software: Python, R, SQL, Flask, React, R Shiny, Streamlit, Tableau, Power BI
+
+---
+
+### GitHub activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=isjustabhi&show_icons=true&hide_border=true&bg_color=05080f&title_color=38BDF8&icon_color=38BDF8&text_color=E2E8F0&count_private=true&rank_icon=github&ring_color=0EA5E9" alt="GitHub stats" width="48%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=isjustabhi&layout=compact&langs_count=6&hide_border=true&bg_color=05080f&title_color=38BDF8&text_color=E2E8F0" alt="Top languages" width="42%" />
+
+[![GitHub Streak](https://streak-stats.demolab.com?user=isjustabhi&hide_border=true&background=05080f&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=E2E8F0&sideNums=E2E8F0)](https://github.com/isjustabhi)
 
 </div>
 
 ---
 
-### `> git log --graph`
-
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=isjustabhi&hide_border=true&background=05080f&ring=38BDF8&fire=F59E0B&currStreakLabel=38BDF8&sideLabels=94A3B8&dates=64748B&currStreakNum=E2E8F0&sideNums=E2E8F0)](https://isjustabhi.com)
+Tucson, Arizona. Open to applied AI, data science, and computational research roles.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=isjustabhi&layout=compact&langs_count=6&hide_border=true&bg_color=05080f&title_color=38BDF8&text_color=E2E8F0)
+[isjustabhi.com](https://isjustabhi.com) · [GitHub Pages](https://isjustabhi.github.io/) · [Calendly](https://calendly.com/isjustabhi) · [LinkedIn](https://www.linkedin.com/in/isjustabhi) · [Medium](https://medium.com/@isjustabhi)
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isjustabhi/isjustabhi/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isjustabhi/isjustabhi/output/github-contribution-grid-snake.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/isjustabhi/isjustabhi/output/github-contribution-grid-snake-dark.svg" />
-  </picture>
-</p>
-
-</div>
-
----
-
-<div align="center">
-
-```
-┌──────────────────────────────────────────────────────────┐
-│  📍  Tucson, AZ · Open to Data Scientist / Agentic AI    │
-│  📧  abhiramn@arizona.edu                                │
-│  🔗  linkedin.com/in/isjustabhi                          │
-│  🌐  isjustabhi.com                                      │
-│  📅  calendly.com/isjustabhi                             │
-│  ✅  Building agents + research software that ships      │
-└──────────────────────────────────────────────────────────┘
-```
-
-![views](https://komarev.com/ghpvc/?username=isjustabhi&color=38BDF8&style=flat-square&label=PROFILE+VIEWS)
-
-*`"Just Abhi. Building things, chasing ideas, and smashing shuttlecocks."`*
+Badminton and hiking when the laptop can wait.
 
 </div>
